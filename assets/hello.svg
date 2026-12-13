@@ -1,19 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="430" height="48" viewBox="0 0 430 48" role="img" aria-labelledby="title">
-  <title id="title">Hi, I'm pyz2190 · 大狗嚼嚼嚼</title>
+  <title id="title">I'm 大狗嚼嚼嚼, Agent/Backend Engineer</title>
   <style>
-    svg { color: #0969da }
-    text { font: bold 21px 'Cascadia Code', Consolas, monospace }
+    svg { color: #0078d7 }
+    text { font: 700 17px 'Cascadia Code', Consolas, monospace }
     @media (prefers-color-scheme: dark) { svg { color: #58a6ff } }
     @media (prefers-reduced-motion: no-preference) {
-      .line { animation: type 1.15s steps(18,end) }
-      .cursor { animation: blink 1s step-end 1.15s 4 }
+      .line { animation: type 2.25s steps(36,end) }
     }
-    @keyframes type { from { width: 0 } to { width: 324px } }
-    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes type { from { width: 0 } to { width: 378px } }
   </style>
-  <clipPath id="reveal"><rect class="line" x="53" y="0" width="324" height="48"/></clipPath>
+  <clipPath id="reveal"><rect class="line" x="26" y="0" width="378" height="48"/></clipPath>
   <g fill="currentColor" clip-path="url(#reveal)">
-    <text x="215" y="31" text-anchor="middle" textLength="320" lengthAdjust="spacingAndGlyphs">Hi, I'm pyz2190 · 大狗嚼嚼嚼</text>
-    <rect class="cursor" x="375" y="11" width="2" height="24"/>
+    <text x="215" y="30" text-anchor="middle" textLength="370" lengthAdjust="spacingAndGlyphs">I'm 大狗嚼嚼嚼, Agent/Backend Engineer</text>
   </g>
 </svg>

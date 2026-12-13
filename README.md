@@ -1,6 +1,9 @@
 <div align="center">
-  <img src="./assets/hello.svg" alt="Hi, I'm pyz2190 · 大狗嚼嚼嚼" />
-  <p>👋 <strong>I build AI tools for on-call engineers and students.</strong></p>
+  <img src="./assets/hello.svg" alt="I'm 大狗嚼嚼嚼, Agent/Backend Engineer" />
+  <p>
+    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28" height="28" alt="👋" />
+    <strong>I'm currently focused on Agent.</strong>
+  </p>
   <p><code>🤖 AI Agents</code> <code>🔍 RAG</code> <code>⚙️ Backend</code></p>
 </div>
 
