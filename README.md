@@ -6,7 +6,7 @@
 
 ## ABOUT ME
 
-<img align="right" width="37%" src="./assets/desk.svg" alt="A pixel Shiba Inu typing away" />
+<img align="right" width="37%" src="./assets/desk.svg" alt="A white pixel Samoyed typing away" />
 
 ### 🌱 Open Source
 
