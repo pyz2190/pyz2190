@@ -6,9 +6,16 @@
 
 ## ABOUT ME
 
+### 🏫 Tongji University | Software Engineering | Class of 2028
+
 <img align="right" width="37%" src="./assets/desk.svg" alt="A white pixel Samoyed typing away" />
 
-### 🌱 Open Source
+### 🌱 Internship Experience
+
+- `得物 (Dewu)` · `Ad Serving Backend`
+- `MiniMax` · `AI Infrastructure`
+
+### 🧩 Open Source
 
 **[YourTJ Hub](https://github.com/YourTongji/YourTJ-Hub)** · [3 merged PRs](https://github.com/YourTongji/YourTJ-Hub/pulls?q=is%3Apr+author%3Apyz2190+is%3Amerged)
 
